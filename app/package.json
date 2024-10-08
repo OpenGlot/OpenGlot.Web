@@ -48,14 +48,14 @@
     "yup": "^1.4.0"
   },
   "scripts": {
-    "start": "HTTPS=true cross-env PORT=8080 react-scripts start",
-    "start:docker": "WATCHPACK_POLLING=true cross-env REACT_APP_ENV=docker PORT=80  react-scripts start",
-    "start:beta": "cross-env REACT_APP_ENV=beta PORT=80  react-scripts start",
-    "start:prod": "cross-env REACT_APP_ENV=prod PORT=80  react-scripts start",
-    "build": "react-scripts build",
-    "build:docker": "cross-env REACT_APP_ENV=docker react-scripts build",
-    "build:beta": "cross-env REACT_APP_ENV=beta react-scripts build",
-    "build:prod": "cross-env REACT_APP_ENV=prod react-scripts build",
+    "start": "node init && HTTPS=true cross-env PORT=8080 react-scripts start",
+    "start:docker": "node init && WATCHPACK_POLLING=true cross-env REACT_APP_ENV=docker PORT=80  react-scripts start",
+    "start:beta": "node init && cross-env REACT_APP_ENV=beta PORT=80  react-scripts start",
+    "start:prod": "node init && cross-env REACT_APP_ENV=prod PORT=80  react-scripts start",
+    "build": "node init && react-scripts build",
+    "build:docker": "node init && cross-env REACT_APP_ENV=docker react-scripts build",
+    "build:beta": "node init && cross-env REACT_APP_ENV=beta react-scripts build",
+    "build:prod": "node init && cross-env REACT_APP_ENV=prod react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
